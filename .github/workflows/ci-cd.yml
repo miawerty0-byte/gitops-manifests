@@ -44,6 +44,7 @@ jobs:
           mvn sonar:sonar
           -Dsonar.projectKey=miawerty0-byte_gitops-manifests
           -Dsonar.organization=miawerty0-byte
+          -Dsonar.branch.name=master
           -Dsonar.host.url=https://sonarcloud.io
           -Dsonar.qualitygate.wait=true
 
